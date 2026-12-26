@@ -1,18 +1,125 @@
----
-layout: default
----
-
-
-{% include career-profile.html %}
-
-{% unless site.data.data.sidebar.education %}
-  {% include education.html %}
-{% endunless %}
-
-{% include experiences.html %}
-
-{% include projects.html %}
-
-{% include publications.html %}
-
-{% include skills.html %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yanan Wang | ELYZA Robotics / KDDI Research</title>
+<meta name="description" content="Yanan Wang, ELYZA Robotics and KDDI Research, working on physical AI, robot foundation models, and multimodal AI.">
+<link rel="canonical" href="https://yanan1989.github.io/">
+<link rel="alternate" hreflang="en" href="https://yanan1989.github.io/">
+<link rel="alternate" hreflang="ja" href="https://yanan1989.github.io/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://yanan1989.github.io/zh.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hero"><div class="wrap">
+<nav aria-label="Language">
+  <a href="index.html" lang="en" aria-current="page">English</a>
+  <a href="ja.html" lang="ja">日本語</a>
+  <a href="zh.html" lang="zh-Hans">中文</a>
+</nav>
+<aside>
+  <img src="profile.png" alt="Portrait of Yanan Wang" width="160" height="160">
+  <h1>Yanan Wang <span lang="ja">王亜楠</span></h1>
+  <p><a href="https://elyza-robotics.ai/">ELYZA Robotics</a><br><a href="https://www.kddi-research.jp/">KDDI Research</a> (concurrent)</p>
+  <p class="bio">I am with ELYZA Robotics and hold a concurrent position at KDDI Research. Building on my background in multimodal AI, I currently work on physical AI, with a focus on robot foundation models. I also help connect research with commercialization through collaborations with universities, research institutes, and external partners. I received my Ph.D. in Engineering from Keio University in 2024, and was a visiting scholar at Stanford University (<a href="https://snap.stanford.edu/">SNAP</a>) from 2020 to 2023.</p>
+  <ul>
+    <li><a href="https://scholar.google.com/citations?user=Cx-cKXcAAAAJ">Google Scholar</a></li>
+    <li><a href="https://www.linkedin.com/in/linked-wang-yanan">LinkedIn</a></li>
+  </ul>
+</aside>
+</div></div>
+<main class="wrap">
+<section id="highlights">
+  <h2>Highlights</h2>
+  <dl class="rows">
+    <div><dt>Oct. 2026</dt><dd><strong>World No. 1, RoboChallenge Table30 V2</strong><br>Real-robot benchmark for robot AI, with KDDI Research's VLA-DM0.5 (as of Oct. 5, 2026). <a href="https://www.kddi-research.jp/topics/2026/100501.html">Announcement</a> (in Japanese)</dd></div>
+    <div><dt>Apr. 2022</dt><dd><strong>World No. 1, Visual Commonsense Reasoning (VCR)</strong><br>Joint work with Stanford University (as of Apr. 8, 2022). <a href="https://www.kddi-research.jp/topics/2022/041801.html">Announcement</a> (in Japanese)</dd></div>
+  </dl>
+</section>
+<section id="interests">
+  <h2>Research Interests</h2>
+  <dl class="rows">
+    <div><dt>Physical AI</dt><dd>Vision-Language-Action (VLA) models, world models, robotic manipulation</dd></div>
+    <div><dt>Multimodal AI</dt><dd>Multimodal foundation models, video understanding, visual question answering</dd></div>
+    <div><dt>Knowledge and reasoning</dt><dd>Commonsense reasoning, knowledge graphs, graph neural networks</dd></div>
+    <div><dt>Affective computing</dt><dd>Emotion recognition, engagement prediction</dd></div>
+  </dl>
+</section>
+<section id="news">
+  <h2>News</h2>
+  <dl class="rows">
+    <div><dt>Dec. 2026</dt><dd>Wrote about our work on RoboChallenge in <a href="https://tech-note.kddi.com/n/nda5b1a04db37">KDDI Tech note</a> (in Japanese).</dd></div>
+    <div><dt>Sep. 2026</dt><dd><a href="https://doi.org/10.48550/arXiv.2512.06845">PA-VAD</a> was presented at ECCV 2026.</dd></div>
+    <div><dt>Jun. 2026</dt><dd><a href="https://doi.org/10.1109/LRA.2026.3682441">LILAC</a> was published in IEEE Robotics and Automation Letters.</dd></div>
+    <div><dt>Apr. 2026</dt><dd><a href="https://doi.org/10.48550/arXiv.2510.07782">RCPU</a> was presented at ICLR 2026.</dd></div>
+    <div><dt>2026</dt><dd><a href="https://doi.org/10.1109/TAFFC.2026.3739572">EngageNet++</a> was published in IEEE Transactions on Affective Computing.</dd></div>
+    <div><dt>2026</dt><dd><a href="https://doi.org/10.1007/978-3-032-21300-6_16">Learning Audio-Visual Embeddings with Inferred Latent Interaction Graphs</a> was published at ECIR 2026.</dd></div>
+    <div><dt>Jul. 2025</dt><dd><a href="https://doi.org/10.48550/arXiv.2507.13609">CoTasks</a> was released on arXiv.</dd></div>
+    <div><dt>Sep. 2023</dt><dd><a href="https://doi.org/10.1109/ICCV51070.2023.01973">VQA-GNN</a>, joint work with Stanford University, was accepted to ICCV 2023. <a href="https://www.kddi-research.jp/topics/2023/092901.html">Announcement</a> (in Japanese)</dd></div>
+  </dl>
+</section>
+<section id="publications">
+  <h2>Selected Publications</h2>
+  <h3>First author</h3>
+  <ul class="pubs">
+    <li><a class="title" href="https://doi.org/10.48550/arXiv.2507.13609">CoTasks: Chain-of-Thought based Video Instruction Tuning Tasks</a>
+      <span class="authors"><b>Yanan Wang</b>, Julio Vizcarra, Zhi Li, Hao Niu, Mori Kurokawa</span><span class="venue">arXiv, 2025</span></li>
+    <li><a class="title" href="https://doi.org/10.48550/arXiv.2409.07747">Multi-object Event Graph Representation Learning for Video Question Answering</a>
+      <span class="authors"><b>Yanan Wang</b>, Shuichiro Haruta, Donghuo Zeng, Julio Vizcarra, Mori Kurokawa</span><span class="venue">arXiv, 2024</span></li>
+    <li><a class="title" href="https://doi.org/10.1109/ICCV51070.2023.01973">VQA-GNN: Reasoning with Multimodal Knowledge via Graph Neural Networks for Visual Question Answering</a>
+      <span class="authors"><b>Yanan Wang</b>, Michihiro Yasunaga, Hongyu Ren, Shinya Wada, Jure Leskovec</span><span class="venue">ICCV 2023</span></li>
+    <li><a class="title" href="https://doi.org/10.1109/ACCESS.2023.3280187">VideoAdviser: Video Knowledge Distillation for Multimodal Transfer Learning</a>
+      <span class="authors"><b>Yanan Wang</b>, Donghuo Zeng, Shinya Wada, Satoshi Kurihara</span><span class="venue">IEEE Access, 2023</span></li>
+    <li><a class="title" href="https://doi.org/10.1145/3382507.3417960">Implicit Knowledge Injectable Cross Attention Audiovisual Model for Group Emotion Recognition</a>
+      <span class="authors"><b>Yanan Wang</b>, Jianming Wu, Panikos Heracleous, Shinya Wada, Rui Kimura, Satoshi Kurihara</span><span class="venue">ICMI 2020</span></li>
+    <li><a class="title" href="https://doi.org/10.1145/3340555.3355720">Multi-Attention Fusion Network for Video-based Emotion Recognition</a>
+      <span class="authors"><b>Yanan Wang</b>, Jianming Wu, Keiichiro Hoashi</span><span class="venue">ICMI 2019</span></li>
+  </ul>
+  <h3>Co-author</h3>
+  <ul class="pubs">
+    <li><a class="title" href="https://doi.org/10.48550/arXiv.2512.06845">PA-VAD: Diffusion-Based Pseudo-Only Video Anomaly Detection via Domain-Aligned Memory Updates</a>
+      <span class="authors">Satoshi Hashimoto, <b>Yanan Wang</b>, Hitoshi Nishimura, Mori Kurokawa</span><span class="venue">ECCV 2026</span></li>
+    <li><a class="title" href="https://doi.org/10.48550/arXiv.2510.07782">RCPU: Rotation-Constrained Error Compensation for Structured Pruning of Large Language Models</a>
+      <span class="authors">Shuichiro Haruta, Kazunori Matsumoto, Zhi Li, <b>Yanan Wang</b>, Mori Kurokawa</span><span class="venue">ICLR 2026</span></li>
+    <li><a class="title" href="https://doi.org/10.1109/LRA.2026.3682441">LILAC: Language-Conditioned Object-Centric Optical Flow for Open-Loop Trajectory Generation</a>
+      <span class="authors">Motonari Kambara, Koki Seno, Tomoya Kaichi, <b>Yanan Wang</b>, Komei Sugiura</span><span class="venue">IEEE Robotics and Automation Letters, 2026</span></li>
+    <li><a class="title" href="https://doi.org/10.1145/3577190.3614164">Do I Have Your Attention: A Large Scale Engagement Prediction Dataset and Baselines</a>
+      <span class="authors">Monisha Singh, Ximi Hoque, Donghuo Zeng, <b>Yanan Wang</b>, Kazushi Ikeda, Abhinav Dhall</span><span class="venue">ICMI 2023</span></li>
+  </ul>
+  <p><a href="https://scholar.google.com/citations?user=Cx-cKXcAAAAJ">Full list on Google Scholar</a></p>
+</section>
+<section id="experience">
+  <h2>Experience</h2>
+  <dl class="rows">
+    <div><dt>2026 – present</dt><dd>ELYZA Robotics</dd></div>
+    <div><dt>2018 – present</dt><dd>Research Scientist, KDDI Research</dd></div>
+    <div><dt>2020 – 2023</dt><dd>Visiting Scholar, Stanford University (SNAP)</dd></div>
+    <div><dt>2017 – 2018</dt><dd>Server Operations Engineer, KDDI Corporation</dd></div>
+    <div><dt>2015 – 2017</dt><dd>Software Engineer, SpeakBUDDY Ltd.</dd></div>
+  </dl>
+</section>
+<section id="education">
+  <h2>Education</h2>
+  <dl class="rows">
+    <div><dt>2019 – 2024</dt><dd>Ph.D. in Engineering, Keio University</dd></div>
+    <div><dt>2015 – 2017</dt><dd>M.Eng., The University of Electro-Communications</dd></div>
+    <div><dt>2011 – 2015</dt><dd>B.Eng., Aoyama Gakuin University</dd></div>
+  </dl>
+</section>
+<section id="talks">
+  <h2>Talks</h2>
+  <dl class="rows">
+    <div><dt>Dec. 21, 2023</dt><dd><span lang="ja">パフォーマンス効率的なマルチモーダル表現学習</span>, Keio University</dd></div>
+  </dl>
+</section>
+<section id="service">
+  <h2>Service</h2>
+  <dl class="rows">
+    <div><dt>2023</dt><dd>Organizer, <a href="https://icmi.acm.org/2023/grand-challenges/">EmotiW 2023</a> (Emotion Recognition in the Wild Challenge), ICMI 2023</dd></div>
+  </dl>
+</section>
+<footer>© Yanan Wang</footer>
+</main>
+</body>
+</html>
